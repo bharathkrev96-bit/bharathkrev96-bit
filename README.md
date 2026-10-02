@@ -38,7 +38,7 @@ CyberSecurity student at Prathyusha Engineering College, Thiruvallur. founding H
 
 ### 🛠 Tools & Platform
 
-`Kali Linux` `Nmap` `Wireshark` `Burp Suite` `VS Code` `GitHub` `Vercel` `Google Cloud`
+`Kali Linux` `Nmap` `Wireshark` `Burp Suite` `Cursor` `GitHub` `Vercel` `Google Cloud`
 
 ### 🏆 Competitive / Practice
 
